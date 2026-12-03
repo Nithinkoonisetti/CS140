@@ -1,0 +1,55 @@
+
+body {
+    font-family: Arial;
+    font-size: 16px;
+    margin: 20px;
+    background-color: white;
+    color: black;
+}
+
+header {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: lightgray;
+    padding: 10px;
+    text-align: center;
+}
+
+main {
+    margin: 20px;
+}
+
+#about {
+    background-color: lightyellow;
+    padding: 15px;
+    border: 1px solid black;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.box {
+    background-color: lightblue;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid black;
+}
+
+footer {
+    background-color: lightgray;
+    padding: 10px;
+    text-align: center;
+}
