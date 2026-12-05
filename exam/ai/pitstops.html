@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>F1 Pit Stops and Fan Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="header-inner"><div class="eyebrow">RACING / PASSION / PRECISION</div><h1>F1 Pit Stops and Fan Form</h1></div></header>
+<nav aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="beginners.html">Beginners</a>
+<a href="drivers.html">Lewis Hamilton</a>
+<a href="circuits.html">Circuits</a>
+<a href="ferrari.html">Ferrari Team</a>
+<a href="pitstops.html" class="active" aria-current="page">Pit Stops</a></nav>
+<main id="main-content">
+<h2>What Is a Pit Stop?</h2><figure class="photo"><img class="feature-image" src="images/pitstop.jpg" alt="Ferrari pit crew changing tires" loading="lazy"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:2012_Italian_GP_-_Ferrari_pit.jpg">Francesco Crippa</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · Wikimedia Commons</figcaption></figure>
+<p>A pit stop is when a driver enters the pit lane so the team can work on the car. During many pit stops, mechanics change the tires before the driver returns to the race.</p>
+<p>Teams choose when to stop based on tire wear, traffic, and the race situation. Stopping at the right time can help a driver gain positions.</p>
+<h2>Types of Tires</h2>
+<p>For dry conditions, Formula 1 uses soft, medium, and hard tire compounds. Softer tires usually give more grip but can wear more quickly. Harder tires are often chosen for longer runs.</p>
+<p>Wet-weather tires are used when rain changes the track conditions. Teams must watch the weather and choose tires carefully.</p>
+<p>Reference: <a href="https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/formula-1-for-dummies-the-choice-of-tyres-in-formula-1-53864/">Pirelli Formula 1 tire information</a>.</p>
+<h2>F1 Fan Form</h2>
+<p>This is a sample form for visitors to share their favorite parts of Formula 1. It checks your answers and displays a message. It does not send or save personal information.</p>
+<form id="fanForm">
+<p><label for="name">Name:</label><br><input type="text" id="name" name="name" required></p>
+<p><label for="email">Email:</label><br><input type="email" id="email" name="email" required></p>
+<p><label for="driver">Favorite Driver:</label><br>
+<select id="driver" name="driver"><option value="hamilton">Lewis Hamilton</option><option value="other">Another driver</option></select></p>
+<p><label for="team">Favorite Team:</label><br>
+<select id="team" name="team"><option value="ferrari">Ferrari</option><option value="mercedes">Mercedes</option><option value="redbull">Red Bull Racing</option><option value="other">Other</option></select></p>
+<p><label for="comments">Comments:</label><br><textarea id="comments" name="comments" rows="4" cols="30"></textarea></p>
+<button type="submit">Submit</button>
+<p id="result" role="status" aria-live="polite"></p>
+</form>
+
+
+</main>
+<footer><p class="ai-note">AI-enhanced version: design, layout, and content presentation assisted by ChatGPT. JavaScript is labeled in script.js.</p><p>SCUDERIA-INSPIRED • F1 FAN GUIDE</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

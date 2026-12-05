@@ -1,0 +1,1 @@
+AI-enhanced F1 fan website. Keep the original graded project in its own folder. Upload the final-ai folder separately and submit its homepage URL for the AI-enhanced assignment. Source images are attributed on each page. Video: Hadz on YouTube. AI assistance disclosed in footer and script.js. Confirm all links and media on the published site.
